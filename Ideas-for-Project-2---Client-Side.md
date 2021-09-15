@@ -2,6 +2,10 @@
 
 Universal style among pages on the site.
 
+### Home
+
+Associate the map images on the home page with the products page, clicking the images can take you to the products page
+
 ### Products
 
 On the products page it can actually be associated with the product records and be dynamic instead of hardcoded
@@ -9,10 +13,6 @@ On the products page it can actually be associated with the product records and 
 ### Business
 
 Business page market rate for each ore
-
-### Home
-
-Associate the map images on the home page with the products page, clicking the images can take you to the products page
 
 ### Sustainability Page:
 
