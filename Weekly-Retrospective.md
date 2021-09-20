@@ -1,7 +1,11 @@
 Joseph
+
  What Went Well: ADM exam, 
+
  Road Blocks: failed on the Monday night code freeze
+
  strategies to improve: Make more progress during the week instead of the weekend
+
 
 Vicky
  What Went Well: Organization in the face of unexpected issues, the presentation went well, vocabulary is expanding, use of English, ADM studying and exam
