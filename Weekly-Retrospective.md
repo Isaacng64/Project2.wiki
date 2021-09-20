@@ -12,7 +12,6 @@ Vicky
  strategies to improve: working with Isaac to work on testing
 
 Isaac
-
  What Went Well: Wire, learning Figma, presentation, testing went well, Visual force page, ADM exam
  Road Blocks: HTML not confident in using it, CSS styling too basic
  strategies to improve: independent studying of HTML/CSS
