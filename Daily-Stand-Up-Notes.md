@@ -1,3 +1,19 @@
+**9/21/2021:**
+
+Isaac:
+
+Planning the week went well for our project work, good roadmap ahead to stick to. He did run into a roadblock with API's, since aura does not support API callouts in JS by default without allowing them in csp. Did find another solution with lightning. Looked at css stuff to have a better stylesheet this time around. Sporatic internet issues, powered through. 
+
+
+Vicky:
+
+Best idea to start with custom components in our case, in agreement. Some modules on trailhead helped understand the bigger picture of the aura project development methodology. Suggests trying one of them out on trailhead. 9/20 was a good day of developing an understanding of aura, and not so much productivity on the actual project yet. Today starting to write the components for real with all the newfound knowledge.
+
+Joseph:
+
+Also spent Monday working on the review challenge and piecing together most of the lecture material in practice using vscode. Encountered some small hiccups of course such as trying to use a div instead of a lightning card, and some bad HTML method of 'hiding' instead of using the aura:if until teammates steered me otherwise. Today the plan is to work on the custom component for the project with the experience I now have to actually make something work, and how to preview and test with a harness app.
+
+
 9/17/2021:
 
 Our squad was focused on studying for the ADM exam and wireframing the client's project. We still need to get higher scores on the practice exams and are trying to make better prototypes for our client project. We are still making sure we understand the material from each daily lecture. We are hoping to better understand how the SPA is going to function altogether with our components.
