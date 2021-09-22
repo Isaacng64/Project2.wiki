@@ -1,3 +1,17 @@
+**9/22/2021:**
+
+Joseph:
+Feeling a little stuck on styling (what's new) and on having the org stuff to work with, couldn't get the metadata to upload from either branch amplifire provided. Got some progress on implementing the wireframe though with slds styling at least.
+
+Isaac:
+lost half of his work because of power/internet issue. Has lightning map that works to show dummy data that was manually implemented. Setting up button to make it pop up and styling. Wrapping stuff in div to make animated transitions on main page.
+
+John:
+Converting main page to aura component. Making progress. Was sick, that is biggest roadblock. 
+
+Vicky:
+Page layout, important to use divs. Tried SLDS, found it handy. Starting on testing.
+
 **9/21/2021:**
 
 Isaac:
