@@ -1,3 +1,16 @@
+**9/23/2021:**
+Vicky:
+Started having computer issues, roadblock. Started Contact form and the catalog form on her component. Concerned about pagination. 
+
+Isaac:
+Test functionality with harness app. Able to attach lightning map to orders and show the tracking location. Figured out how to do search bar with lightning inputs. Having some issues with the rerendering of the lightning map, and getting all of the components to work together.
+
+John:
+Mostly concerned about styling. Had a similar issue yesterday as Isaac with getting input to query for a particular record, also found the same lightning input as the solution. 
+
+Joseph:
+Roadblocked with SOQL searches through relationships of the Order and Order Items and Products to get for example both the Product names and Quantities on an order together in an aura function, did figure it out but now stuck on how to actually send the information and receive it properly as not a standard object anymore. Today will be working on that, and refactoring into more subcomponents.
+
 **9/22/2021:**
 
 Joseph:
