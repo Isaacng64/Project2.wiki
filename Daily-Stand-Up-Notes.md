@@ -1,3 +1,17 @@
+**9/24/2021:**
+Vicky:
+Working with the catalog list/table and making it work with displaying the product image. Component events solved the problem! 
+
+John:
+Roadblocked on not being able to preview. May have to refactor. Followed a deprecated example and has to redo some stuff because of that.
+
+Isaac:
+Got all individual components to work, and trying to get his (non-custom) events all to fire on a given keystroke. Work on styling after that.
+
+Joseph:
+Changed some schema things like requried fields. Constantly roadblocked on random little things. Just has left to interface with the catalog for ADDING a brand new product into the cart, and styling.
+
+
 **9/23/2021:**
 Vicky:
 Started having computer issues, roadblock. Started Contact form and the catalog form on her component. Concerned about pagination. 
