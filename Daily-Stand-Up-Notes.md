@@ -1,9 +1,9 @@
 **9/29/21**
-The team had to wrap up some last minute coding problems and then prepare presentations for the project with some minor roadblocks. Although it seemed we were bulletproof on Monday, we ran into several issues that affected our demo, although we are looking to study more to be able to tackle any more problems we had.
+The team had to wrap up some last-minute coding problems and then prepare presentations for the project with some minor roadblocks. Although it seemed we were bulletproof on Monday, we ran into several issues that affected our demo, although we are looking to study more to be able to tackle any more problems we had.
 
 **9/24/2021:**
 Vicky:
-Working with the catalog list/table and making it work with displaying the product image. Component events solved the problem! 
+Working with the catalog list/table and making it work with displaying the product image. Application events solved the problem! 
 
 John:
 Roadblocked on not being able to preview. May have to refactor. Followed a deprecated example and has to redo some stuff because of that.
@@ -12,7 +12,7 @@ Isaac:
 Got all individual components to work, and trying to get his (non-custom) events all to fire on a given keystroke. Work on styling after that.
 
 Joseph:
-Changed some schema things like requried fields. Constantly roadblocked on random little things. Just has left to interface with the catalog for ADDING a brand new product into the cart, and styling.
+Changed some schema things like required fields. Constantly roadblocked on random little things. Just has left to interface with the catalog for ADDING a brand new product into the cart, and styling.
 
 
 **9/23/2021:**
