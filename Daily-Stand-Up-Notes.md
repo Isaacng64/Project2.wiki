@@ -1,3 +1,6 @@
+**9/29/21**
+The team had to wrap up some last minute coding problems and then prepare presentations for the project with some minor roadblocks. Although it seemed we were bulletproof on Monday, we ran into several issues that affected our demo, although we are looking to study more to be able to tackle any more problems we had.
+
 **9/24/2021:**
 Vicky:
 Working with the catalog list/table and making it work with displaying the product image. Component events solved the problem! 
